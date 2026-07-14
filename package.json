@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.18.0",
+    "typescript": "^6.0.3"
+  }
+}
